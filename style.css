@@ -1,0 +1,82 @@
+body {
+    background-color: #f3e5f5; /* Light Lavender background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Georgia', serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 450px;
+}
+
+#instruction {
+    color: #7b1fa2; /* Deep Purple */
+    font-size: 1.1rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.05);
+}
+
+.heart img {
+    width: 70px;
+    cursor: pointer;
+    /* This filter turns the red icon into a nice purple shade */
+    filter: hue-rotate(280deg); 
+    animation: beat 1.2s infinite ease-in-out;
+}
+
+@keyframes beat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.25); }
+}
+
+#message {
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(123, 31, 162, 0.15); /* Purple shadow */
+    border: 2px solid #e1bee7; /* Soft purple border */
+    text-align: left;
+    display: none;
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+#message h2 {
+    color: #6a1b9a; /* Darker Purple for the heading */
+    font-size: 1.4rem;
+    text-align: center;
+    margin-top: 0;
+}
+
+#message p {
+    color: #4a148c; /* Dark Indigo/Purple for text readability */
+    line-height: 1.6;
+    font-size: 1rem;
+    margin-bottom: 15px;
+}
+
+.signature {
+    text-align: center;
+    font-style: italic;
+    font-weight: bold;
+    color: #7b1fa2 !important;
+}
+
+/* Entrance Animation */
+.show {
+    display: block !important;
+    animation: slideUp 0.8s ease-out forwards;
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(40px); }
+    to { opacity: 1; transform: translateY(0); }
+}
